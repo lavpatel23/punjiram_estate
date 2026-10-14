@@ -1,0 +1,985 @@
+{
+  "projectId": 573,
+  "projectName": "Shivalik Residences",
+  "registrationNo": "PR/GJ/AHMEDABAD/AHMEDABAD CITY/AUDA/RAA00645/091117",
+  "sourceUrl": "https://gujrera.gujarat.gov.in/#/project-preview?id=NTcz",
+  "acknowledgementNo": "PR/AHMEDABAD/AHMADABAD CITY/AHMEDABAD TPO/170728/000378",
+  "scannedDocuments": [
+    {
+      "name": "Index",
+      "pageTypeId": 1,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfMS5wZGY="
+    },
+    {
+      "name": "Encumbrance certificate copy",
+      "pageTypeId": 2,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfMi5wZGY="
+    },
+    {
+      "name": "Notarized declaration (Form-B) copy",
+      "pageTypeId": 3,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfMy5wZGY="
+    },
+    {
+      "name": "Approved building plan/plotting plan certificate copy ",
+      "pageTypeId": 4,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfNC5wZGY="
+    },
+    {
+      "name": "Approved layout plan certificate copy ",
+      "pageTypeId": 5,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfNS5wZGY="
+    },
+    {
+      "name": "Proforma for agreement for sell copy ",
+      "pageTypeId": 6,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfNi5wZGY="
+    },
+    {
+      "name": "Commencement certificate copy",
+      "pageTypeId": 8,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfOC5wZGY="
+    },
+    {
+      "name": "Commencement certificate copy",
+      "pageTypeId": 8,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfOC5wZGY="
+    },
+    {
+      "name": "Area development plan copy",
+      "pageTypeId": 9,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfOS5wZGY="
+    },
+    {
+      "name": "Proforma for sell deed copy",
+      "pageTypeId": 10,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfMTAucGRm"
+    },
+    {
+      "name": "Self-attested project registration fee submission copy",
+      "pageTypeId": 12,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfMTIucGRm"
+    },
+    {
+      "name": "Land Document",
+      "pageTypeId": 20,
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/gujreraapi/getfile?RootFile=UkFBMDA2NDUwOTExMTc=&FileName=UkFBMDA2NDUwOTExMTdfMjAucGRm"
+    }
+  ],
+  "projectImage": {
+    "name": "Project Photo",
+    "documentUid": "PMUHK49WH367G7C18JBKMIQYRF38TUN13HHIBJUQ765T6291PE",
+    "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/PMUHK49WH367G7C18JBKMIQYRF38TUN13HHIBJUQ765T6291PE"
+  },
+  "Project Summary": {
+    "projectName": "Shivalik Residences",
+    "gujreraRegNo": "PR/GJ/AHMEDABAD/AHMEDABAD CITY/AUDA/RAA00645/091117",
+    "projectAddress": "Near Shahibaug Underpass Shahibaug",
+    "taluka": "Ahmedabad City",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "projectType": "Residential/Group Housing",
+    "aboutProperty": "4 and 5 BHK",
+    "projectStartDate": "16-01-2015",
+    "projectEndDate": "30-10-2018",
+    "projectLandArea": 5622,
+    "totalOpenArea": 4484,
+    "totalCoveredArea": 1138,
+    "carpetAreaOfUnits": {
+      "min": 238.03,
+      "max": 292.08
+    },
+    "planPassingAuthority": "Ahmedabad Municipal Corporation",
+    "redevelopmentProject": "NIL",
+    "affordableHousing": "NO",
+    "commonAmenities": [
+      "Road",
+      "Water Supply",
+      "Disposal of sewage water",
+      "Garden",
+      "Water Conservation",
+      "Lift",
+      "Security",
+      "Fire Safety"
+    ],
+    "typeDetails": {
+      "asOn": null,
+      "rows": []
+    },
+    "promoterDetails": {
+      "promoterName": "SHIVALIK DEVELOPERS PRIVATE LIMITED",
+      "promoterType": "COMPANY",
+      "officeAddress": "Near Shahibaug Underpass Ahmedabad City Ahmedabad Gujarat 380004",
+      "partnersLabel": "Competent Persons",
+      "partners": [
+        {
+          "name": "TARAL SATISHKUMAR SHAH",
+          "authorizedSignatory": true
+        },
+        {
+          "name": "CHITRAK SATISHBHAI SHAH",
+          "authorizedSignatory": false
+        }
+      ],
+      "projectEstimatedCost": null,
+      "percentageLoanAgainstEstimatedCost": null
+    },
+    "compliance": {
+      "totalQuarterlyComplianceRequired": 4,
+      "totalQuarterlyComplianceComplied": 2,
+      "totalQuarterlyComplianceDefaulted": 0,
+      "totalAnnualComplianceRequired": 2,
+      "totalAnnualComplianceComplied": 0,
+      "totalAnnualComplianceDefaulted": 0
+    },
+    "collectionBankDetails": null,
+    "constructionBookingStatus": [
+      {
+        "blockName": "A",
+        "blockProgress": 100,
+        "commonAmenitiesProgress": 100
+      },
+      {
+        "blockName": "B",
+        "blockProgress": 99.85,
+        "commonAmenitiesProgress": 100
+      }
+    ],
+    "status": [
+      {
+        "type": "Registration",
+        "applicationNumber": "PR/GJ/AHMEDABAD/AHMEDABAD CITY/AUDA/RAA00645/091117",
+        "date": "2017-11-09"
+      },
+      {
+        "type": "Complaint",
+        "applicationNumber": "GJ/CMP/NCQR/Ahmedabad/190330/0376",
+        "date": "2019-06-03"
+      }
+    ],
+    "draftAfs": {
+      "name": "Draft AFS",
+      "documentUid": "CMZ1JWFL7W9UD7EN1KG386MWK5EX35UYO1QBT4AINSEVTYS2AS",
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/CMZ1JWFL7W9UD7EN1KG386MWK5EX35UYO1QBT4AINSEVTYS2AS"
+    }
+  },
+  "Project Profile": {
+    "projectName": "Shivalik Residences",
+    "projectLandArea": 5622,
+    "averageCarpetAreaOfUnits": {
+      "min": 238.03,
+      "max": 292.08
+    },
+    "totalOpenArea": 4484,
+    "totalCoveredArea": 1138,
+    "projectAddress": "Near Shahibaug Underpass, Ahmedabad City, Ahmedabad, Gujarat, 380004",
+    "socialMedia": {
+      "facebook": null,
+      "twitter": null,
+      "youTube": null
+    },
+    "aboutProperty": "4 and 5 BHK",
+    "projectStartDate": "16-01-2015",
+    "projectEndDate": "30-10-2018",
+    "projectStatus": "Ongoing",
+    "type": "Residential/Group Housing",
+    "website": "https://www.shivalikgroup.com/",
+    "gujreraCertificateProject": {
+      "name": "GujRERA Certificate Project",
+      "documentUid": "M4FRGXTYLTIVA73S6QB220XF46YOHE890RW8AR9DRAL43GIIQ5",
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/M4FRGXTYLTIVA73S6QB220XF46YOHE890RW8AR9DRAL43GIIQ5"
+    },
+    "gujreraCertificateAlteration": {
+      "name": "GujRERA Certificate Alteration",
+      "documentUid": null,
+      "downloadUrl": null
+    },
+    "gujreraCertificateExtension": {
+      "name": "GujRERA Certificate Extension",
+      "documentUid": null,
+      "downloadUrl": null
+    },
+    "gujreraCertificateAlteration15": {
+      "name": "GujRERA Certificate Alteration15",
+      "documentUid": null,
+      "downloadUrl": null
+    },
+    "totalUnits": 0,
+    "availableUnits": 0,
+    "totalTowersBlocks": 2,
+    "planPassingAuthority": "Ahmedabad Municipal Corporation",
+    "approvedDate": "09-11-2017",
+    "projectDocuments": [
+      {
+        "name": "Approved Layout Plan",
+        "documentUid": "7LA9UIAK3VLM39P7WM58YOIT7FXELGEUBD7A53E6YI86YYMTUF",
+        "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/7LA9UIAK3VLM39P7WM58YOIT7FXELGEUBD7A53E6YI86YYMTUF"
+      },
+      {
+        "name": "Land documents & Location",
+        "documentUid": "IN4JHM6BOT0E4Y0DW3OC9QFAE3CIZOZTA5PM74LK8III2EWVC3",
+        "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/IN4JHM6BOT0E4Y0DW3OC9QFAE3CIZOZTA5PM74LK8III2EWVC3"
+      },
+      {
+        "name": "Approved Building/Plotting Plan",
+        "documentUid": "P1KQSQFAXUCTO450M31W08BO8W6Z2O3OE7T7EIFU8EH3UESMZC",
+        "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/P1KQSQFAXUCTO450M31W08BO8W6Z2O3OE7T7EIFU8EH3UESMZC"
+      },
+      {
+        "name": "Building/Infrastructure Plan of Plotting",
+        "documentUid": "P1KQSQFAXUCTO450M31W08BO8W6Z2O3OE7T7EIFU8EH3UESMZC",
+        "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/P1KQSQFAXUCTO450M31W08BO8W6Z2O3OE7T7EIFU8EH3UESMZC"
+      },
+      {
+        "name": "Brochure",
+        "documentUid": "OU17JW4T86BTA2J02DJFSJ51NCPR6B0L1MYGJSKAA4N19WO49Q",
+        "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/OU17JW4T86BTA2J02DJFSJ51NCPR6B0L1MYGJSKAA4N19WO49Q"
+      },
+      {
+        "name": "Project Specification",
+        "documentUid": "L8Z2RPYZUT8ETEN6IB8TTQ7DZ4IWQ9ZRCOW28291U2VKZC6B4B",
+        "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/L8Z2RPYZUT8ETEN6IB8TTQ7DZ4IWQ9ZRCOW28291U2VKZC6B4B"
+      },
+      {
+        "name": "Draft AFS",
+        "documentUid": "CMZ1JWFL7W9UD7EN1KG386MWK5EX35UYO1QBT4AINSEVTYS2AS",
+        "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/CMZ1JWFL7W9UD7EN1KG386MWK5EX35UYO1QBT4AINSEVTYS2AS"
+      },
+      {
+        "name": "Form-1 PDF",
+        "documentUid": "UM9NKA39LND9OWIUGE1DTJ8UH0342TK5ZUBEZCYKK7BQQ70VTH",
+        "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/UM9NKA39LND9OWIUGE1DTJ8UH0342TK5ZUBEZCYKK7BQQ70VTH"
+      },
+      {
+        "name": "Form-2 PDF",
+        "documentUid": "FJ3AQS3FTGQHXGRNSQELGUGHJ9THLOVTA5VNNRY1SZXTJNZ76I",
+        "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/FJ3AQS3FTGQHXGRNSQELGUGHJ9THLOVTA5VNNRY1SZXTJNZ76I"
+      },
+      {
+        "name": "Commencement Certificate",
+        "documentUid": "HA3TXKOWUGBK3NKCSFAARENFERGTJXGKOJH7JA8X6EZL2HREUG",
+        "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/HA3TXKOWUGBK3NKCSFAARENFERGTJXGKOJH7JA8X6EZL2HREUG"
+      }
+    ],
+    "certificateDetails": [
+      {
+        "applicationType": "Project Registration",
+        "architectCertificate": {
+          "name": "Architect Certificate",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        "engineerCertificate": {
+          "name": "Engineer Certificate",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        "caCertificate": {
+          "name": "CA Certificate",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        "formEight": {
+          "name": "Form-8",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        "applicationSubmissionDate": "2017-07-28"
+      },
+      {
+        "applicationType": "Q-1",
+        "architectCertificate": {
+          "name": "Architect Certificate",
+          "documentUid": "U6SZP0YZE5USBVF9G8UYM53P2QQG4Y580Z3CW6BHWN9G3W21GB",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/U6SZP0YZE5USBVF9G8UYM53P2QQG4Y580Z3CW6BHWN9G3W21GB"
+        },
+        "engineerCertificate": {
+          "name": "Engineer Certificate",
+          "documentUid": "JLDHA3VJD1RWQ1LA6GR3TR8CT6FT0IA9IHXPN4MQ4YD57Z775A",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/JLDHA3VJD1RWQ1LA6GR3TR8CT6FT0IA9IHXPN4MQ4YD57Z775A"
+        },
+        "caCertificate": {
+          "name": "CA Certificate",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        "formEight": {
+          "name": "Form-8",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        "applicationSubmissionDate": "2018-07-26"
+      },
+      {
+        "applicationType": "Q-E",
+        "architectCertificate": {
+          "name": "Architect Certificate",
+          "documentUid": "UM9NKA39LND9OWIUGE1DTJ8UH0342TK5ZUBEZCYKK7BQQ70VTH",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/UM9NKA39LND9OWIUGE1DTJ8UH0342TK5ZUBEZCYKK7BQQ70VTH"
+        },
+        "engineerCertificate": {
+          "name": "Engineer Certificate",
+          "documentUid": "FJ3AQS3FTGQHXGRNSQELGUGHJ9THLOVTA5VNNRY1SZXTJNZ76I",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/FJ3AQS3FTGQHXGRNSQELGUGHJ9THLOVTA5VNNRY1SZXTJNZ76I"
+        },
+        "caCertificate": {
+          "name": "CA Certificate",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        "formEight": {
+          "name": "Form-8",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        "applicationSubmissionDate": "2019-06-20"
+      }
+    ],
+    "annualCompliance": [
+      {
+        "financialYear": "2017-18",
+        "status": "EXEMPT",
+        "file": {
+          "name": "Annual Compliance",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        "applicationSubmissionDate": null
+      },
+      {
+        "financialYear": "2018-19",
+        "status": "EXEMPT",
+        "file": {
+          "name": "Annual Compliance",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        "applicationSubmissionDate": null
+      }
+    ],
+    "commonAmenities": [
+      {
+        "name": "Pool",
+        "available": false
+      },
+      {
+        "name": "Disposal of sewage water",
+        "available": true
+      },
+      {
+        "name": "Lift",
+        "available": true
+      },
+      {
+        "name": "Garden",
+        "available": true
+      },
+      {
+        "name": "Security",
+        "available": true
+      },
+      {
+        "name": "Drinking Water",
+        "available": false
+      },
+      {
+        "name": "Water Conservation",
+        "available": true
+      },
+      {
+        "name": "Water Supply",
+        "available": true
+      },
+      {
+        "name": "Renewable Energy",
+        "available": false
+      },
+      {
+        "name": "Community Hall",
+        "available": false
+      },
+      {
+        "name": "Fire Safety",
+        "available": true
+      },
+      {
+        "name": "Road",
+        "available": true
+      }
+    ],
+    "distanceFromProject": {},
+    "location": {
+      "boundary": [
+        {
+          "lat": 23.05625959832575,
+          "lng": 72.59116991800875
+        },
+        {
+          "lat": 23.05626453423796,
+          "lng": 72.59117260021776
+        },
+        {
+          "lat": 23.056262066281874,
+          "lng": 72.59117796463579
+        },
+        {
+          "lat": 23.056257130369563,
+          "lng": 72.59154810947985
+        },
+        {
+          "lat": 23.056138668419745,
+          "lng": 72.5915588383159
+        },
+        {
+          "lat": 23.056143604336402,
+          "lng": 72.59117796463579
+        },
+        {
+          "lat": 23.056242322631537,
+          "lng": 72.59117260021776
+        },
+        {
+          "lat": 23.056244790587982,
+          "lng": 72.59117796463579
+        },
+        {
+          "lat": 23.056249726500756,
+          "lng": 72.59117260021776
+        },
+        {
+          "lat": 23.056239397694867,
+          "lng": 72.59117796463579
+        },
+        {
+          "lat": 23.05613080756387,
+          "lng": 72.59117260021776
+        },
+        {
+          "lat": 23.056244333607832,
+          "lng": 72.59118332905382
+        }
+      ]
+    },
+    "otherImportantDocuments": {
+      "Technical Documents": [
+        {
+          "name": "Approved Building Plan/Plotting Plan",
+          "documentUid": "P1KQSQFAXUCTO450M31W08BO8W6Z2O3OE7T7EIFU8EH3UESMZC",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/P1KQSQFAXUCTO450M31W08BO8W6Z2O3OE7T7EIFU8EH3UESMZC"
+        },
+        {
+          "name": "Approved Layout Plan",
+          "documentUid": "7LA9UIAK3VLM39P7WM58YOIT7FXELGEUBD7A53E6YI86YYMTUF",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/7LA9UIAK3VLM39P7WM58YOIT7FXELGEUBD7A53E6YI86YYMTUF"
+        },
+        {
+          "name": "Approved Section Plan/ Infrastructure Plan",
+          "documentUid": "P1KQSQFAXUCTO450M31W08BO8W6Z2O3OE7T7EIFU8EH3UESMZC",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/P1KQSQFAXUCTO450M31W08BO8W6Z2O3OE7T7EIFU8EH3UESMZC"
+        },
+        {
+          "name": "Area Development Plan",
+          "documentUid": "52LKF03G9BK31Q9VVDZQ1HZFKZAD45ZYAQGNI6XXQQG68BM8TG",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/52LKF03G9BK31Q9VVDZQ1HZFKZAD45ZYAQGNI6XXQQG68BM8TG"
+        },
+        {
+          "name": "Draft Brochure",
+          "documentUid": "OU17JW4T86BTA2J02DJFSJ51NCPR6B0L1MYGJSKAA4N19WO49Q",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/OU17JW4T86BTA2J02DJFSJ51NCPR6B0L1MYGJSKAA4N19WO49Q"
+        },
+        {
+          "name": "Non Agriculture (NA) Order and Fire Opinion from Authority",
+          "documentUid": "I9PW47OGQ5M2AVMI3YWN7LZKDDP179YRIZR8FERGITP2L2TH15",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/I9PW47OGQ5M2AVMI3YWN7LZKDDP179YRIZR8FERGITP2L2TH15"
+        },
+        {
+          "name": "Project Photo",
+          "documentUid": "PMUHK49WH367G7C18JBKMIQYRF38TUN13HHIBJUQ765T6291PE",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/PMUHK49WH367G7C18JBKMIQYRF38TUN13HHIBJUQ765T6291PE"
+        },
+        {
+          "name": "Project Specification",
+          "documentUid": "L8Z2RPYZUT8ETEN6IB8TTQ7DZ4IWQ9ZRCOW28291U2VKZC6B4B",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/L8Z2RPYZUT8ETEN6IB8TTQ7DZ4IWQ9ZRCOW28291U2VKZC6B4B"
+        },
+        {
+          "name": "Any other Document",
+          "documentUid": "9ACWI7BTTHJ4C0TDBKKW7CZS5EB42LFBS9SVSR1KH632TTUB11",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/9ACWI7BTTHJ4C0TDBKKW7CZS5EB42LFBS9SVSR1KH632TTUB11"
+        }
+      ],
+      "Financial Documents": [
+        {
+          "name": "Audited Balance Sheet 1",
+          "documentUid": "W59KS5C3FAAS1IISFZP5WZI3Y3LHI8ULEIVXU4N36BN8PRK1O1",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/W59KS5C3FAAS1IISFZP5WZI3Y3LHI8ULEIVXU4N36BN8PRK1O1"
+        },
+        {
+          "name": "Audited Balance Sheet 2",
+          "documentUid": "T8W8I21723S078S9US7BJWQ23LOL7O62XNSZGHKJDHZ5PA8W2I",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/T8W8I21723S078S9US7BJWQ23LOL7O62XNSZGHKJDHZ5PA8W2I"
+        },
+        {
+          "name": "Audited Balance Sheet 3",
+          "documentUid": "82EPW3AAWSN2XV1YVRZ92WBAOHZ0MRAZR5XBYYHGQBPM0DEQE4",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/82EPW3AAWSN2XV1YVRZ92WBAOHZ0MRAZR5XBYYHGQBPM0DEQE4"
+        },
+        {
+          "name": "Audited Profit & Loss Statement 1",
+          "documentUid": "RORGYZ51O1H6C74C153GTX305L1T6UYDOHYNIEFBXQNU1A5VN7",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/RORGYZ51O1H6C74C153GTX305L1T6UYDOHYNIEFBXQNU1A5VN7"
+        },
+        {
+          "name": "Audited Profit & Loss Statement 2",
+          "documentUid": "ET4KFCLR4FD73ELWDPGA8U4LJ95TZTPPJ5GBAH341ZS2IR6ZOI",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/ET4KFCLR4FD73ELWDPGA8U4LJ95TZTPPJ5GBAH341ZS2IR6ZOI"
+        },
+        {
+          "name": "Audited Profit & Loss Statement 3",
+          "documentUid": "8LCUENDD5F5ZQGXC1BRFI9F0QDB6DR7FJV9LFUOKK8EG3UOY5K",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/8LCUENDD5F5ZQGXC1BRFI9F0QDB6DR7FJV9LFUOKK8EG3UOY5K"
+        },
+        {
+          "name": "Cash Flow Statement 1",
+          "documentUid": "KS7DTVFUWBBBU1AAR7YHQF0B35UH7U3465CWXSB5L9953A6RFU",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/KS7DTVFUWBBBU1AAR7YHQF0B35UH7U3465CWXSB5L9953A6RFU"
+        },
+        {
+          "name": "Cash Flow Statement 2",
+          "documentUid": "FF7E8KVVTLG360LLTPM9678QNRR0ETBATPWALBQO5A8FS1NX99",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/FF7E8KVVTLG360LLTPM9678QNRR0ETBATPWALBQO5A8FS1NX99"
+        },
+        {
+          "name": "Cash Flow Statement 3",
+          "documentUid": "UGP8K9WSGJ29CWGBR97L5JFNEOV5QUPPROP1BI60MCVPETLASQ",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/UGP8K9WSGJ29CWGBR97L5JFNEOV5QUPPROP1BI60MCVPETLASQ"
+        },
+        {
+          "name": "Auditor's Report 1",
+          "documentUid": "4KXZKNWY8PROGTEKTU0FNY6CF0R4Z5KHLLQDXS7TQYEITBA1XY",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/4KXZKNWY8PROGTEKTU0FNY6CF0R4Z5KHLLQDXS7TQYEITBA1XY"
+        },
+        {
+          "name": "Auditor's Report 2",
+          "documentUid": "GYVP5A9XIXY4V2CR7T3KXBUDI7NI3B20VMYRQENDVJVCFYZ7QU",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/GYVP5A9XIXY4V2CR7T3KXBUDI7NI3B20VMYRQENDVJVCFYZ7QU"
+        },
+        {
+          "name": "Auditor's Report 3",
+          "documentUid": "3KO22F6I9BZ16H9ZZXUZQZQT7PDV9DSI2PCD3SMIQEK7SONGFW",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/3KO22F6I9BZ16H9ZZXUZQZQT7PDV9DSI2PCD3SMIQEK7SONGFW"
+        },
+        {
+          "name": "Auditor's Document 1",
+          "documentUid": "4KXZKNWY8PROGTEKTU0FNY6CF0R4Z5KHLLQDXS7TQYEITBA1XY",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/4KXZKNWY8PROGTEKTU0FNY6CF0R4Z5KHLLQDXS7TQYEITBA1XY"
+        },
+        {
+          "name": "Auditor's Document 2",
+          "documentUid": "GYVP5A9XIXY4V2CR7T3KXBUDI7NI3B20VMYRQENDVJVCFYZ7QU",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/GYVP5A9XIXY4V2CR7T3KXBUDI7NI3B20VMYRQENDVJVCFYZ7QU"
+        },
+        {
+          "name": "Auditor's Document 3",
+          "documentUid": "3KO22F6I9BZ16H9ZZXUZQZQT7PDV9DSI2PCD3SMIQEK7SONGFW",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/3KO22F6I9BZ16H9ZZXUZQZQT7PDV9DSI2PCD3SMIQEK7SONGFW"
+        },
+        {
+          "name": "Income Tax Return 1",
+          "documentUid": "0C7B9ACTPYOL6LTZKST070ZZQ3Z9H6EDW5HAUNWCAFGPVN71RO",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/0C7B9ACTPYOL6LTZKST070ZZQ3Z9H6EDW5HAUNWCAFGPVN71RO"
+        },
+        {
+          "name": "Income Tax Return 2",
+          "documentUid": "Z60AVD7VKREFQFGBYAZA3WIA18P3E32YBAJMOKSDGQMVAHLFDT",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/Z60AVD7VKREFQFGBYAZA3WIA18P3E32YBAJMOKSDGQMVAHLFDT"
+        },
+        {
+          "name": "Income Tax Return 3",
+          "documentUid": "IVSOH8NZGYD12CP6S4F3XWEGHR0GKAT64DSZ1NQV4NZHL97AA6",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/IVSOH8NZGYD12CP6S4F3XWEGHR0GKAT64DSZ1NQV4NZHL97AA6"
+        },
+        {
+          "name": "Director's Report 1",
+          "documentUid": "33TX24F0YUJ8JS12KX6FMDSM02AGIFSC9JWZQWG8BKPL91SMT7",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/33TX24F0YUJ8JS12KX6FMDSM02AGIFSC9JWZQWG8BKPL91SMT7"
+        },
+        {
+          "name": "Director's Report 2",
+          "documentUid": "3CW3MQ4S151L09ZSVMJM72GYAPLC0D9WUOBTIHUZD8V3L8DQA7",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/3CW3MQ4S151L09ZSVMJM72GYAPLC0D9WUOBTIHUZD8V3L8DQA7"
+        },
+        {
+          "name": "Director's Report 3",
+          "documentUid": "BA2WKTVIPSEEKELRN3RB5EAP25LC3MKQDGOR3SVXOUNR9ZLTBV",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/BA2WKTVIPSEEKELRN3RB5EAP25LC3MKQDGOR3SVXOUNR9ZLTBV"
+        }
+      ],
+      "Legal Document": [
+        {
+          "name": "Land Document",
+          "documentUid": "IN4JHM6BOT0E4Y0DW3OC9QFAE3CIZOZTA5PM74LK8III2EWVC3",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/IN4JHM6BOT0E4Y0DW3OC9QFAE3CIZOZTA5PM74LK8III2EWVC3"
+        },
+        {
+          "name": "Affidavit by Promoter (Form B)",
+          "documentUid": "3DXWJNHW3YKBX1B99MZY02YZ0BAQB5TM8NHTLF3K6BKX3GXE5N",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/3DXWJNHW3YKBX1B99MZY02YZ0BAQB5TM8NHTLF3K6BKX3GXE5N"
+        },
+        {
+          "name": "Drainage Affidavit",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        {
+          "name": "Original 7/12 Document",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        {
+          "name": "Property Card",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        {
+          "name": "Performa for Sale Agreement",
+          "documentUid": "CMZ1JWFL7W9UD7EN1KG386MWK5EX35UYO1QBT4AINSEVTYS2AS",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/CMZ1JWFL7W9UD7EN1KG386MWK5EX35UYO1QBT4AINSEVTYS2AS"
+        },
+        {
+          "name": "Draft Allotment Letter",
+          "documentUid": "V4Y0TCUKVA5E1YNXQZWVVLOC55499ZAEGPUMSYBDW5WE8OM12N",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/V4Y0TCUKVA5E1YNXQZWVVLOC55499ZAEGPUMSYBDW5WE8OM12N"
+        },
+        {
+          "name": "Draft Sale Deed",
+          "documentUid": "9ACWI7BTTHJ4C0TDBKKW7CZS5EB42LFBS9SVSR1KH632TTUB11",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/9ACWI7BTTHJ4C0TDBKKW7CZS5EB42LFBS9SVSR1KH632TTUB11"
+        },
+        {
+          "name": "Encumbrance Certificate",
+          "documentUid": "0A8969YCWRB9JHIBIXVK8GKYWFG0LPAAXBLECZKZXBMY1OYEUN",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/0A8969YCWRB9JHIBIXVK8GKYWFG0LPAAXBLECZKZXBMY1OYEUN"
+        },
+        {
+          "name": "Title Report",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        {
+          "name": "Title Certificate",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        {
+          "name": "PAN Card",
+          "documentUid": "0WM5LVNT9ZJ7HS6RB7TKP4USQ4I926M3OZ2J9DEHAHTX662LDJ",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/0WM5LVNT9ZJ7HS6RB7TKP4USQ4I926M3OZ2J9DEHAHTX662LDJ"
+        }
+      ],
+      "NOC Documents": [
+        {
+          "name": "AIRPORT",
+          "documentUid": "A6FGC3MUCZYBSA50YGH9YYOVPAJEJTXTN396W4IU3KNQUZP7KL",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/A6FGC3MUCZYBSA50YGH9YYOVPAJEJTXTN396W4IU3KNQUZP7KL",
+          "blockName": "A"
+        },
+        {
+          "name": "ENVIRONMENT",
+          "documentUid": "K9OJV2YI3JTABY72SY0S4D0BQ2O1NTCQ7J9VZUN5VGDB1O1ZQO",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/K9OJV2YI3JTABY72SY0S4D0BQ2O1NTCQ7J9VZUN5VGDB1O1ZQO",
+          "blockName": "A"
+        },
+        {
+          "name": "Airport and Environment",
+          "documentUid": "SGFUBKQBXF3NZ1TB9Q6SYDS2KDN0WMCU0PMPPTCFEF8HX2K0XZ",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/SGFUBKQBXF3NZ1TB9Q6SYDS2KDN0WMCU0PMPPTCFEF8HX2K0XZ",
+          "blockName": "A"
+        },
+        {
+          "name": "AIRPORT",
+          "documentUid": "14HQFJ5GYFZI7GUROUGBSLPVKWB4EGXGTY6MOEE3F1ZS8G2KLF",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/14HQFJ5GYFZI7GUROUGBSLPVKWB4EGXGTY6MOEE3F1ZS8G2KLF",
+          "blockName": "B"
+        },
+        {
+          "name": "ENVIRONMENT",
+          "documentUid": "PZ3TAZ36TL9Z023OY12F585A9DI6RTBRGSBOH93GJT3U4OEBCO",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/PZ3TAZ36TL9Z023OY12F585A9DI6RTBRGSBOH93GJT3U4OEBCO",
+          "blockName": "B"
+        },
+        {
+          "name": "environment & airport",
+          "documentUid": "EUNY6P47CLD5XIE3IETZ5BI8IA2DZX9B05U0LIOAHYYX1OHVHD",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/EUNY6P47CLD5XIE3IETZ5BI8IA2DZX9B05U0LIOAHYYX1OHVHD",
+          "blockName": "B"
+        }
+      ]
+    },
+    "moreProjectsBySameDeveloper": [
+      {
+        "projectId": 21728,
+        "projectName": "Presente By Shivalik",
+        "projectType": "Residential/Group Housing",
+        "projectStatus": "New",
+        "regNo": null
+      },
+      {
+        "projectId": 19205,
+        "projectName": "Shivalik Wave",
+        "projectType": "Commercial",
+        "projectStatus": "New",
+        "regNo": null
+      },
+      {
+        "projectId": 17392,
+        "projectName": "Shivalik Curv",
+        "projectType": "Commercial",
+        "projectStatus": "New",
+        "regNo": null
+      }
+    ],
+    "scanForProjectDetails": "https://gujrera.gujarat.gov.in/?/#/pp?id=NTcz"
+  },
+  "Promoters": {
+    "promoterId": 18748,
+    "promoterName": "SHIVALIK DEVELOPERS PRIVATE LIMITED",
+    "promoterType": "COMPANY",
+    "email": "promoter@example.test",
+    "mobile": "9000000000",
+    "landline": null,
+    "panNo": "AAACZ0000Z",
+    "companyRegistrationNumber": "U45201GJ2004PTC045025",
+    "dateOfIncorporation": "2004-11-11",
+    "address": "Shivalik House, Besides Satellite Police Station Ramdevnagar Cross Road, Satellite",
+    "taluka": "Ahmedabad City",
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "pinCode": "380015",
+    "status": "REGISTERED",
+    "registeredOn": "2023-12-27",
+    "logo": {
+      "name": "Promoter Logo",
+      "documentUid": "3QyP4DWnM6f1h86aK8qVSPqAX28zMjkYBlzKhZJgxczMI8DDHasbs9ZDHM0Ad1liaBPSBh2ML6hyo86929oVTHVXI3LLldlUFA",
+      "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/3QyP4DWnM6f1h86aK8qVSPqAX28zMjkYBlzKhZJgxczMI8DDHasbs9ZDHM0Ad1liaBPSBh2ML6hyo86929oVTHVXI3LLldlUFA"
+    },
+    "authorizedSignatories": [
+      {
+        "name": "TARAL SATISHKUMAR SHAH",
+        "email": "person0@example.test",
+        "mobile": "9000000001",
+        "panNo": "ABCPZ0000Z",
+        "address": "Example address 0",
+        "district": "Ahmedabad",
+        "state": "GUJARAT",
+        "pinCode": "380015",
+        "profilePhoto": {
+          "name": "Profile Photo",
+          "documentUid": "Q3HQRMHWSHBW6E8CS468MYKDJ4VIPH1ABBUVOCDPZ8NUB5P5Y7",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/Q3HQRMHWSHBW6E8CS468MYKDJ4VIPH1ABBUVOCDPZ8NUB5P5Y7"
+        }
+      }
+    ],
+    "associates": [
+      {
+        "name": "TARAL SATISHKUMAR SHAH",
+        "status": null,
+        "panNo": "ABCPZ0001Z",
+        "email": "person1@example.test",
+        "mobile": "9000000002",
+        "address": "Example address 1",
+        "district": "Ahmedabad",
+        "state": "GUJARAT",
+        "pinCode": "380058",
+        "profilePhoto": {
+          "name": "Profile Photo",
+          "documentUid": "Y8EH43927TZQSB748GRAN54SITT8WMZ0WQSCNMD3Z8I0M1SV5Y",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/Y8EH43927TZQSB748GRAN54SITT8WMZ0WQSCNMD3Z8I0M1SV5Y"
+        }
+      },
+      {
+        "name": "CHITRAK SATISHBHAI SHAH",
+        "status": null,
+        "panNo": "ABCPZ0002Z",
+        "email": "person2@example.test",
+        "mobile": "9000000003",
+        "address": "Example address 2",
+        "district": "Ahmedabad",
+        "state": "GUJARAT",
+        "pinCode": "380058",
+        "profilePhoto": {
+          "name": "Profile Photo",
+          "documentUid": "W173XXLFYBKGBSEZ3I8XV072MKJCDIMQUBXWCFGWBY3GNGCQ4Q",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/W173XXLFYBKGBSEZ3I8XV072MKJCDIMQUBXWCFGWBY3GNGCQ4Q"
+        }
+      }
+    ],
+    "group": {
+      "promoterGroupHistoryDetails": "",
+      "yearsOfExperienceInGujarat": null,
+      "yearsOfExperienceOfGroupEntity": null,
+      "areaConstructedForOngoingProjects": null,
+      "completedProjectsByGroupEntity": null,
+      "totalProjectsTillDate": 0,
+      "yearsOfExperienceInOtherStates": null,
+      "areaConstructedForCompletedProjects": null,
+      "totalAreaConstructedTillDate": 0,
+      "ongoingProjectsByGroupEntity": null,
+      "developerGroupName": "",
+      "typeOfEnterprise": "Company",
+      "websiteUrl": "https://www.shivalikgroup.com/",
+      "officeAddress": "",
+      "district": "Ahmedabad",
+      "state": "GUJARAT",
+      "taluka": "Ahmedabad City",
+      "pinCode": null,
+      "twitterHandle": null,
+      "facebookPageLink": null,
+      "youTubeChannelLink": null,
+      "developerGroupCertificate": null
+    },
+    "projectProfessionals": {
+      "architects": [
+        {
+          "regNo": "AMCER0642170417R1",
+          "name": "V B Contractor",
+          "email": "cadunit@gmail.com",
+          "mobile": null
+        }
+      ],
+      "engineers": [
+        {
+          "regNo": "SD0092200816R2",
+          "name": "Naresh K shah",
+          "email": "anshah@nkshah.com",
+          "mobile": null
+        }
+      ],
+      "contractors": [
+        {
+          "name": "Chavda Infra Pvt Ltd",
+          "email": "chavdainfra21@yahoo.com",
+          "mobile": null
+        }
+      ],
+      "agents": []
+    }
+  },
+  "Progress & RERA Actions": {
+    "formEight": null,
+    "constructionBookingStatus": {
+      "lastUpdatedOn": "2019-06-20",
+      "blocks": [
+        {
+          "blockName": "A",
+          "progressPercent": 100
+        },
+        {
+          "blockName": "B",
+          "progressPercent": 99.85
+        }
+      ],
+      "commonAmenitiesPercent": 100
+    },
+    "projectProgress": [
+      {
+        "quarter": "April 2018",
+        "progressPercent": 95.29
+      },
+      {
+        "quarter": "November 2018",
+        "progressPercent": 99.94
+      }
+    ],
+    "blockBookingStatus": [],
+    "blockwisePhotos": [
+      {
+        "blockName": "A",
+        "photos": [
+          {
+            "name": "Photo",
+            "documentUid": "IMQ8RHGKR7S6DZ9K86Q5PAUKVAA9EFCJNV8TY33EPHDDL0BSJT",
+            "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/IMQ8RHGKR7S6DZ9K86Q5PAUKVAA9EFCJNV8TY33EPHDDL0BSJT"
+          }
+        ]
+      },
+      {
+        "blockName": "B",
+        "photos": [
+          {
+            "name": "Photo",
+            "documentUid": "WXTYDC7N4L45FFVRW42W31OA2T206RMKPP1CQK0FC20R6C2RJ6",
+            "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/WXTYDC7N4L45FFVRW42W31OA2T206RMKPP1CQK0FC20R6C2RJ6"
+          }
+        ]
+      }
+    ],
+    "unitWiseBookingStatus": {
+      "submittedOn": "2018-06-06",
+      "units": []
+    },
+    "blockBookingDetails": [],
+    "peCompliance": {
+      "verified": false,
+      "form4": [
+        {
+          "name": "Form 4/4A",
+          "documentUid": "K7WXUYV8AXC9B4IHTYYH0KV492RL7DOJRGYJ10PQ24HVKTFI7L",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/K7WXUYV8AXC9B4IHTYYH0KV492RL7DOJRGYJ10PQ24HVKTFI7L"
+        },
+        {
+          "name": "Latest Revenue Record (7/12 Property Card)",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        {
+          "name": "Affidavit cum Declaration indicating transfer of common amenities",
+          "documentUid": "SSI8M24TAPUXP5CP37RYPF9FJXB0HJ5HHZ76D8VIU42UFHTHOM",
+          "downloadUrl": "https://gujrera.gujarat.gov.in/vdms/download/SSI8M24TAPUXP5CP37RYPF9FJXB0HJ5HHZ76D8VIU42UFHTHOM"
+        },
+        {
+          "name": "Society registration date / date of Certificate of Incorporation",
+          "documentUid": null,
+          "downloadUrl": null
+        },
+        {
+          "name": "Notarized Society handover document",
+          "documentUid": null,
+          "downloadUrl": null
+        }
+      ],
+      "buildingUsePermissionDetails": [
+        {
+          "blockName": "A",
+          "receivedOn": null,
+          "number": null,
+          "document": {
+            "name": "BU/OC Document",
+            "documentUid": null,
+            "downloadUrl": null
+          },
+          "planAsApprovedByAuthority": {
+            "name": "BU/OC Plan as Approved by Authority",
+            "documentUid": null,
+            "downloadUrl": null
+          }
+        },
+        {
+          "blockName": "B",
+          "receivedOn": null,
+          "number": null,
+          "document": {
+            "name": "BU/OC Document",
+            "documentUid": null,
+            "downloadUrl": null
+          },
+          "planAsApprovedByAuthority": {
+            "name": "BU/OC Plan as Approved by Authority",
+            "documentUid": null,
+            "downloadUrl": null
+          }
+        }
+      ]
+    }
+  }
+}

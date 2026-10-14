@@ -1,0 +1,169 @@
+@import 'tailwindcss';
+
+@source '../js/**/*.{ts,tsx}';
+@source '../views/**/*.blade.php';
+
+/* Design tokens — see DESIGN.md §5 */
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Noto Sans Gujarati', 'Noto Sans Devanagari';
+    --font-display: 'Bricolage Grotesque', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+
+    /* Warm ivory ground, charcoal text, deep forest green (homepage design 2026). */
+    --color-ink-900: #1f1f1b;
+    --color-ink-600: #55534b;
+    --color-ink-400: #75716a;
+    --color-line: #e6e0d3;
+    --color-surface: #fffdf8;
+    --color-canvas: #f5f1e8;
+
+    --color-brand-50: #e9efe7;
+    --color-brand-100: #cfddc9;
+    --color-brand-500: #2d5a43;
+    --color-brand-700: #1e3b2c;
+    --color-brand-900: #122619;
+    --color-accent-500: #b8915a;
+
+    --radius-card: 18px;
+    --radius-field: 12px;
+
+    --shadow-card: 0 1px 2px rgb(31 31 27 / 0.05);
+    --shadow-card-hover: 0 30px 60px -30px rgb(31 31 27 / 0.35);
+    --shadow-float: 0 40px 80px -40px rgb(31 31 27 / 0.45);
+
+    --ease-out-soft: cubic-bezier(0.22, 0.8, 0.24, 1);
+    --ease-in-out-soft: cubic-bezier(0.65, 0, 0.35, 1);
+
+    --animate-rise: rise 0.95s var(--ease-out-soft) both;
+    --animate-unveil: unveil 1.5s var(--ease-in-out-soft) 0.15s both;
+    --animate-settle: settle 2.4s var(--ease-out-soft) 0.15s both;
+    --animate-floaty: floaty 7s ease-in-out infinite;
+    --animate-ticker: ticker 48s linear infinite;
+}
+
+@keyframes rise {
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+@keyframes unveil {
+    from {
+        clip-path: inset(100% 0 0 0 round 240px 240px 28px 28px);
+    }
+    to {
+        clip-path: inset(0 0 0 0 round 240px 240px 28px 28px);
+    }
+}
+@keyframes settle {
+    from {
+        transform: scale(1.14);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+@keyframes floaty {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+@keyframes ticker {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+@keyframes drift {
+    from {
+        transform: translateY(-36px);
+    }
+    to {
+        transform: translateY(36px);
+    }
+}
+
+/* Scroll-driven motion where supported; elsewhere content is simply shown. */
+@supports (animation-timeline: view()) {
+    .parallax {
+        animation: drift linear both;
+        animation-timeline: view();
+        animation-range: cover;
+    }
+    .reveal-on-scroll {
+        animation: rise linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 40%;
+    }
+}
+
+.glass {
+    background: rgb(251 248 242 / 0.78);
+    -webkit-backdrop-filter: blur(18px) saturate(1.15);
+    backdrop-filter: blur(18px) saturate(1.15);
+    border: 1px solid rgb(255 255 255 / 0.7);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@layer base {
+    html {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+        @apply bg-canvas text-ink-600;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        @apply font-display text-ink-900;
+    }
+
+    :focus-visible {
+        @apply outline-2 outline-offset-2 outline-brand-500;
+    }
+
+    /* Preflight resets buttons to `cursor: default`; anything clickable
+       should show the hand pointer instead. */
+    button,
+    [role='button'],
+    [role='tab'],
+    [role='option'],
+    a[href],
+    label:has(input[type='checkbox'], input[type='radio'], input[type='file']),
+    summary,
+    select,
+    input[type='checkbox'],
+    input[type='radio'],
+    input[type='range'],
+    input[type='file'],
+    input[type='file']::file-selector-button {
+        cursor: pointer;
+    }
+
+    button:disabled,
+    select:disabled,
+    input:disabled,
+    [aria-disabled='true'] {
+        cursor: not-allowed;
+    }
+}

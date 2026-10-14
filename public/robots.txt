@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /account
+Disallow: /_dev
+Disallow: /rera?
+
+Sitemap: /sitemap.xml
